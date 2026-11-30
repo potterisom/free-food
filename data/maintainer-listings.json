@@ -221,6 +221,27 @@
       "source": "Williams calendar",
       "url": "https://events.williams.edu/event/center-for-learning-in-action-clia-open-office-hours-6/2027-01-20/",
       "eligibility": "Check listing"
+    },
+    {
+      "title": "WOC Water of the Week (Sunset WOW)",
+      "date": "2026-12-03",
+      "start": "16:00",
+      "end": "17:00",
+      "food": "Drinks to warm up after the swim",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
+    },
+    {
+      "title": "WOC Sunrise Hike at Pine Cobble",
+      "date": "2026-12-04",
+      "start": "05:55",
+      "end": "08:45",
+      "food": "Breakfast snacks and beverages",
+      "location": "Paresky Center, Park Street side",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
     }
   ],
   "cancellations": [
