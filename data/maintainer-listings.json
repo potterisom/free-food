@@ -242,6 +242,58 @@
       "source": "Williams Outing Club newsletter",
       "eligibility": "Check invitation",
       "rsvp": true
+    },
+    {
+      "title": "WGSS Student Social Hour with Dr. Cara Snyder",
+      "date": "2026-12-04",
+      "start": "14:00",
+      "end": "15:00",
+      "food": "Snacks",
+      "location": "101 Hollander",
+      "source": "Williams calendar",
+      "eligibility": "Williams students",
+      "url": "https://events.williams.edu/event/transnational-feminist-scholarship-in-motion/"
+    },
+    {
+      "title": "Gradient SF Trip Debrief: AI Careers and Opportunities",
+      "date": "2026-12-04",
+      "start": "16:00",
+      "food": "Snacks and drinks",
+      "location": "Wachenheim 113",
+      "source": "Daily Messages",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/gradient-sf-trip-debrief-ai-careers-and-opportunities-friday-4pm/"
+    },
+    {
+      "title": "Yalda Night Event with SWANA & WPS – with Persian food, music, and poetry!",
+      "date": "2026-12-04",
+      "start": "18:30",
+      "end": "20:00",
+      "food": "Persian food",
+      "location": "Dodd House, Dodd Dining Room",
+      "source": "Williams calendar",
+      "eligibility": "Check listing",
+      "url": "https://events.williams.edu/event/yalda-night-event-with-swana-wps-with-persian-food-music-and-poetry/"
+    },
+    {
+      "title": "December Writing Friday",
+      "date": "2026-12-04",
+      "start": "09:00",
+      "end": "16:00",
+      "food": "Snacks, beverages, lunch, and wine and cheese",
+      "location": "Oakley Center",
+      "source": "Department website",
+      "eligibility": "Check listing",
+      "rsvp": true,
+      "url": "https://oakley.williams.edu/events/december-writing-friday/"
+    },
+    {
+      "title": "Queer Community Afternoon: Winter Care Package Party (12/8)",
+      "date": "2026-12-08",
+      "food": "Eggnog and cookies",
+      "source": "Department website",
+      "eligibility": "Specific group",
+      "url": "https://hr.williams.edu/announcements/queer-community-afternoon-winter-care-package-party-12-8/"
     }
   ],
   "cancellations": [
