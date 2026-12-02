@@ -294,6 +294,38 @@
       "source": "Department website",
       "eligibility": "Specific group",
       "url": "https://hr.williams.edu/announcements/queer-community-afternoon-winter-care-package-party-12-8/"
+    },
+    {
+      "title": "Middlebury Language Schools and Leibowitz Fellowship Information Session",
+      "date": "2026-12-04",
+      "start": "12:00",
+      "end": "12:45",
+      "food": "Pizza",
+      "location": "Griffin 3",
+      "source": "Daily Messages",
+      "eligibility": "Check listing",
+      "rsvp": true,
+      "url": "https://events.williams.edu/event/middlebury-language-schools-and-leibowitz-fellowship-information-session-friday-12-4-12-pm/"
+    },
+    {
+      "title": "Jumuah Workshop with Imam Ammar Abdul Rahman, followed by West African dinner",
+      "date": "2026-12-04",
+      "start": "18:00",
+      "food": "West African dinner",
+      "source": "Williams calendar",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/jumuah-muslim-friday-prayers-followed-by-lunch-for-students-faculty-staff-friends-and-allies/2026-12-04/"
+    },
+    {
+      "title": "Center for Learning in Action (CLiA) Open Office Hours",
+      "date": "2027-01-27",
+      "start": "11:30",
+      "end": "13:00",
+      "food": "Treats",
+      "location": "Paresky Center",
+      "source": "Williams calendar",
+      "url": "https://events.williams.edu/event/center-for-learning-in-action-clia-open-office-hours-6/2027-01-27/",
+      "eligibility": "Check listing"
     }
   ],
   "cancellations": [
