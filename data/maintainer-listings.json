@@ -326,6 +326,64 @@
       "source": "Williams calendar",
       "url": "https://events.williams.edu/event/center-for-learning-in-action-clia-open-office-hours-6/2027-01-27/",
       "eligibility": "Check listing"
+    },
+    {
+      "title": "ACE Holiday Ephning Pub Night",
+      "date": "2026-12-03",
+      "start": "20:00",
+      "end": "23:00",
+      "food": "Pizza and drinks (alcohol with valid ID)",
+      "location": "Dodd Dining Room and Living Room",
+      "source": "Daily Messages",
+      "eligibility": "Williams students",
+      "rsvp": true,
+      "limited": true,
+      "url": "https://events.williams.edu/event/ace-holiday-ephning-pub-night/"
+    },
+    {
+      "title": "MinCo Steering Game Night",
+      "date": "2026-12-03",
+      "start": "19:00",
+      "end": "21:00",
+      "food": "Catered Dave's Hot Chicken",
+      "location": "Davis Center Multipurpose Room",
+      "source": "Campus email",
+      "eligibility": "Williams students"
+    },
+    {
+      "title": "Ephelia's Roots Final Pop-Up",
+      "date": "2026-12-04",
+      "start": "11:00",
+      "end": "15:00",
+      "food": "Snacks",
+      "location": "Paresky Center",
+      "source": "Daily Messages",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/ephelias-roots-final-pop-up/"
+    },
+    {
+      "title": "Makers Market",
+      "date": "2026-12-04",
+      "start": "12:00",
+      "end": "17:00",
+      "food": "Free light refreshments",
+      "location": "Paresky Center, Baxter Hall",
+      "source": "Daily Messages",
+      "eligibility": "Open to all",
+      "url": "https://events.williams.edu/event/makers-market-friday-december-4th-baxter-hall-1200-500-pm/"
+    },
+    {
+      "title": "Student Focus Group: AI in the Co-curriculum (Lunch & Discussion)",
+      "date": "2026-12-11",
+      "start": "12:00",
+      "end": "13:00",
+      "food": "Free lunch",
+      "location": "Faculty House",
+      "source": "Daily Messages",
+      "eligibility": "Williams students",
+      "rsvp": true,
+      "limited": true,
+      "url": "https://events.williams.edu/event/student-focus-group-help-shape-the-future-of-ai-in-the-co-curriculum-at-williams-college/"
     }
   ],
   "cancellations": [
