@@ -384,6 +384,25 @@
       "rsvp": true,
       "limited": true,
       "url": "https://events.williams.edu/event/student-focus-group-help-shape-the-future-of-ai-in-the-co-curriculum-at-williams-college/"
+    },
+    {
+      "title": "Mohawk Forest Gift Wrapping Party (CLiA volunteers)",
+      "date": "2026-12-06",
+      "start": "17:00",
+      "end": "19:00",
+      "food": "Tony's for volunteers",
+      "source": "Daily Messages",
+      "eligibility": "Check listing",
+      "rsvp": true,
+      "url": "https://events.williams.edu/event/volunteer-for-the-2026-mohawk-forest-gift-wrapping-party/"
+    },
+    {
+      "title": "KoW Formal",
+      "date": "2026-12-05",
+      "start": "21:00",
+      "food": "Free snacks",
+      "source": "Campus email",
+      "eligibility": "Check invitation"
     }
   ],
   "cancellations": [
