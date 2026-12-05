@@ -166,17 +166,6 @@
       "eligibility": "Williams community"
     },
     {
-      "title": "Chai and Chat with the Chaplain",
-      "date": "2026-12-11",
-      "start": "16:00",
-      "end": "17:00",
-      "food": "Chai and tea",
-      "location": "Paresky Center",
-      "source": "Williams calendar",
-      "url": "https://events.williams.edu/event/chai-and-chat-with-the-chaplain-this-thursday-at-4pm-for-students-staff-and-faculty/2026-12-11/",
-      "eligibility": "Williams community"
-    },
-    {
       "title": "Lunchtime Skate- lunch & lessons included! (12/16)",
       "date": "2026-12-16",
       "start": "12:00",
@@ -403,6 +392,16 @@
       "food": "Free snacks",
       "source": "Campus email",
       "eligibility": "Check invitation"
+    },
+    {
+      "title": "Chai and Chat with the Chaplain and Prof. Souhail Chichah",
+      "date": "2026-12-10",
+      "start": "16:00",
+      "food": "Chai and tea",
+      "location": "Paresky 205",
+      "source": "Muslim Life Newsletter",
+      "url": "https://events.williams.edu/event/chai-and-chat-with-the-chaplain-this-thursday-at-4pm-for-students-staff-and-faculty/2026-12-11/",
+      "eligibility": "Williams community"
     }
   ],
   "cancellations": [
@@ -436,6 +435,10 @@
     },
     {
       "title": "Jumuah (Muslim Friday Prayers) followed by lunch – for students, faculty, staff, friends and allies",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Chai and Chat with the Chaplain",
       "date": "2026-12-11"
     }
   ]
