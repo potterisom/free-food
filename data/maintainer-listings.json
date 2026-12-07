@@ -402,6 +402,38 @@
       "source": "Muslim Life Newsletter",
       "url": "https://events.williams.edu/event/chai-and-chat-with-the-chaplain-this-thursday-at-4pm-for-students-staff-and-faculty/2026-12-11/",
       "eligibility": "Williams community"
+    },
+    {
+      "title": "WOC Water of the Week (WOW) at Torrey Woods",
+      "date": "2026-12-10",
+      "start": "13:30",
+      "end": "14:30",
+      "food": "Warm drinks",
+      "location": "Torrey Woods",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
+    },
+    {
+      "title": "WOC Sunrise Hike at Pine Cobble",
+      "date": "2026-12-11",
+      "start": "05:55",
+      "end": "08:45",
+      "food": "Breakfast snacks and beverages",
+      "location": "Paresky Center, Park Street side",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
+    },
+    {
+      "title": "WOC Campfire and S'mores at Poker Flats",
+      "date": "2026-12-11",
+      "start": "20:00",
+      "food": "S'mores",
+      "location": "Poker Flats fire pit",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
     }
   ],
   "cancellations": [
