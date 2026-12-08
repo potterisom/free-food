@@ -434,6 +434,36 @@
       "source": "Williams Outing Club newsletter",
       "eligibility": "Check invitation",
       "rsvp": true
+    },
+    {
+      "title": "ISA x Williams Choir Community Engagement and Karaoke",
+      "date": "2026-12-08",
+      "start": "19:00",
+      "food": "Pizza and desserts",
+      "location": "Griffin 3",
+      "source": "Daily Messages",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/isa-x-williams-choir-community-engagement-and-karaoke-tuesday-8th-december-7pm-griffin-3/"
+    },
+    {
+      "title": "Greek Table (last of the semester)",
+      "date": "2026-12-09",
+      "start": "16:00",
+      "food": "Greek snacks",
+      "location": "Language Resource Center, Hollander (first floor)",
+      "source": "Williams calendar",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/join-the-last-greek-table-this-wednesday-dec-9-at-4pm-note-the-time-and-location-change/"
+    },
+    {
+      "title": "CS Cocoa & Cookies: Ctrl+Alt+Treat Colloquium Break",
+      "date": "2026-12-11",
+      "start": "14:30",
+      "end": "15:00",
+      "food": "Hot cocoa and Good Night Kitchen cookies",
+      "location": "TCL Computer Science Lounge",
+      "source": "Computer Science colloquium email",
+      "eligibility": "Check invitation"
     }
   ],
   "cancellations": [
