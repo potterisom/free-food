@@ -497,6 +497,59 @@
       "source": "Williams calendar",
       "eligibility": "Open to all",
       "url": "https://events.williams.edu/event/volunteer-to-help-the-community-this-coming-january/"
+    },
+    {
+      "title": "VISTA Christmas Movie Night",
+      "date": "2026-12-10",
+      "start": "18:00",
+      "food": "Snacks",
+      "location": "La Casa (Daily Messages lists Spencer House)",
+      "source": "Daily Messages",
+      "eligibility": "Williams students",
+      "url": "https://events.williams.edu/event/christmas-movie-night-with-vista-10-12/"
+    },
+    {
+      "title": "Come get your Finals Fuel! (EcoReps build-your-own snack mix)",
+      "date": "2026-12-11",
+      "start": "11:30",
+      "end": "13:30",
+      "food": "Build-your-own snack/trail mix",
+      "location": "Paresky Center (Baxter)",
+      "source": "Social Calendar",
+      "eligibility": "Williams students",
+      "url": "https://events.williams.edu/event/come-get-your-finals-fuel/"
+    },
+    {
+      "title": "Chipotle with Greylock at WAD #3: Neon Night",
+      "date": "2026-12-11",
+      "start": "21:00",
+      "end": "23:00",
+      "food": "Chipotle and drinks",
+      "location": "Goodrich Hall",
+      "source": "Social Calendar",
+      "eligibility": "Williams students",
+      "url": "https://events.williams.edu/event/chipotle-with-greylock-at-wad-3-neon-night/"
+    },
+    {
+      "title": "Amnesty Write for Rights Letter-Writing",
+      "date": "2026-12-12",
+      "start": "13:30",
+      "food": "Pizza and snacks",
+      "location": "Paresky 220",
+      "source": "Daily Messages",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/want-to-free-those-who-have-been-wrongfully-imprisoned-join-amnesty-on-12-12-to-write-letters/"
+    },
+    {
+      "title": "WOC Finals Study Break: Sunset Rock & Hot Cocoa",
+      "date": "2026-12-13",
+      "start": "15:00",
+      "end": "17:30",
+      "food": "Hot chocolate",
+      "location": "Sunset Rock (short hike from campus)",
+      "source": "Williams Outing Club newsletter",
+      "eligibility": "Check invitation",
+      "rsvp": true
     }
   ],
   "cancellations": [
