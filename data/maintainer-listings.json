@@ -550,6 +550,36 @@
       "source": "Williams Outing Club newsletter",
       "eligibility": "Check invitation",
       "rsvp": true
+    },
+    {
+      "title": "AASiA x BSU Film Screening & Snacks: Do The Right Thing",
+      "date": "2026-12-11",
+      "food": "Snacks",
+      "location": "Davis Center Room 107",
+      "source": "Daily Messages",
+      "eligibility": "Williams students",
+      "url": "https://events.williams.edu/event/aasia-x-bsu-film-screening-snacks-today-in-dc-room-107/"
+    },
+    {
+      "title": "Feminist Poetry and Print Culture, 1968-1988 (exhibition opening)",
+      "date": "2026-12-14",
+      "start": "10:30",
+      "end": "11:30",
+      "food": "Apple cider, tea and pastries",
+      "location": "Special Collections galleries, Sawyer Library (4th floor)",
+      "source": "Daily Messages",
+      "eligibility": "Williams community",
+      "url": "https://events.williams.edu/event/feminist-poetry-and-print-culture-1968-1988-monday-dec-14-1030-1130-a-m-special-collections/"
+    },
+    {
+      "title": "Philosophy Thesis Presentation: Will Logue '26.5",
+      "date": "2026-12-14",
+      "start": "11:00",
+      "end": "11:45",
+      "food": "Refreshments",
+      "location": "Schapiro 141",
+      "source": "Philosophy Department email",
+      "eligibility": "Open to all"
     }
   ],
   "cancellations": [
