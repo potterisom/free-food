@@ -624,6 +624,28 @@
       "source": "Daily Messages",
       "url": "https://events.williams.edu/event/thesis-writing-open-work-sessions-at-the-writing-center-2/",
       "eligibility": "Specific group"
+    },
+    {
+      "title": "GEOS Opportunities Lunch",
+      "date": "2027-01-07",
+      "start": "12:00",
+      "end": "13:00",
+      "food": "Free lunch",
+      "location": "Wachenheim 102",
+      "source": "Daily Messages",
+      "url": "https://events.williams.edu/event/geos-opportunities-lunch/",
+      "eligibility": "Williams students"
+    },
+    {
+      "title": "Ephventures Leader Information Session",
+      "date": "2027-01-07",
+      "start": "17:30",
+      "end": "19:30",
+      "food": "Dinner",
+      "location": "Paresky Auditorium",
+      "source": "Daily Messages",
+      "url": "https://events.williams.edu/event/ephventures-leader-information-session-thursday-january-7th/",
+      "eligibility": "Specific group"
     }
   ],
   "cancellations": [
